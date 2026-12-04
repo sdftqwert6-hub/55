@@ -7,11 +7,11 @@
       globals: {
         console: "readonly",
         document: "readonly",
-        window: "readonly"
-      }
+        window: "readonly",
+      },
     },
     rules: {
-      "no-undef": "error"
-    }
-  }
+      "no-undef": "error",
+    },
+  },
 ];
