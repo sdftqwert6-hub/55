@@ -31,3 +31,12 @@ jobs:
         with:
           name: dist
           path: dist
+
+      - name: Check formatting (Prettier)
+        run: npx prettier --check .
+
+      - name: Lint JavaScript (ESLint)
+        run: npx eslint .
+
+      - name: Lint CSS (Stylelint)
+        run: npx stylelint "**/*.css"
