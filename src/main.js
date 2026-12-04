@@ -8,3 +8,5 @@ btn.addEventListener("click", () => {
     count++;
     message.textContent = `Кнопка нажата раз: ${count}`;
 });
+const userName = "Алия";
+console.log(userNme);
